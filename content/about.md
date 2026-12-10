@@ -37,10 +37,10 @@ A short CV follows. The complete CV is available as a [PDF](https://d9w.github.i
 <!-- Advising -->
 ## Advising
 
-I have co-advised 7 PhD students, 5 of whom have defended. I supervised the postdoctoral research of [Erwan Lecarpentier](https://scholar.google.com/citations?user=jFtlb0oAAAAJ&hl=en&oi=ao) and co-supervise that of [Giorgia Nadizar](https://giorgia-nadizar.github.io/).
+I have co-advised 7 PhD students, 6 of whom have defended. I supervised the postdoctoral research of [Erwan Lecarpentier](https://scholar.google.com/citations?user=jFtlb0oAAAAJ&hl=en&oi=ao) and co-supervise that of [Giorgia Nadizar](https://giorgia-nadizar.github.io/).
 
 - **2026-present**: Grégoire Marie
-- **2023-present**: [Camilo de la Torre](https://scholar.google.com/citations?user=b7ZpuzkAAAAJ)
+- **2023-2026**: [Camilo De La Torre](https://scholar.google.com/citations?user=b7ZpuzkAAAAJ), Extending Genetic Programming for Interpretable and Performant Machine Learning
 - **2023-2026**: [Estelle Chigot](https://www.linkedin.com/in/estelle-chigot/), [Image-Based Synthetic-to-Real Domain Adaptation for Robust Object Recognition](https://theses.fr/2026UTLSA021)
 - **2022-2025**: [Paul Antoine le Tolguenec](https://www.linkedin.com/in/paul-antoine-le-tolguenec-128b4018a/), [Exploration Methods for Reinforcement Learning Applied to Critical System Testing](https://theses.fr/2025ESAE0017)
 - **2021-2024**: [Paul Templier](https://templierpaul.github.io/), [Leveraging Structure in Evolutionary Neural Policy Search](https://theses.fr/2024ESAE0020)
